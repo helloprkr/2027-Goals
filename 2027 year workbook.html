@@ -1,0 +1,460 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>2027 year workbook</title>
+<meta name="claude:search" content="A one-hour personal year review and goal-setting workbook for 2027. You answer twelve timed sections, reflection first and then goals, with examples beside each one, and get a dated plan with a weekly rhythm, a year tracker and monthly check-ins. Cream paper, ink and a woodcut-style year wheel. Also: New Year's resolutions planner, annual review journal, habit tracker.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<style id="wbs">
+:root{color-scheme:light dark;
+--paper:light-dark(#f5efe2,#171210);--leaf:light-dark(#fbf7ed,#201a15);--ink:light-dark(#1a1410,#ece2cd);--soft:light-dark(#5a4e42,#b9ac96);
+--rule:light-dark(rgba(26,20,16,.26),rgba(236,226,205,.26));--ochre:light-dark(#c08a3e,#cf9a4c);--near:light-dark(#1a1410,#0c0907);--furrow:light-dark(#f5efe2,#a89a82);
+--d:'Instrument Serif',Georgia,serif;--b:'EB Garamond',Georgia,serif;--m:'JetBrains Mono',ui-monospace,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/*core*/
+*{box-sizing:border-box;min-width:0}
+body{background:var(--paper);color:var(--ink);font:18px/1.6 var(--b);overflow-x:clip;margin:0}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,6.4vw,76px);letter-spacing:-.01em}h2{font-size:clamp(34px,4.4vw,52px)}h3{font-size:clamp(25px,2.8vw,32px)}
+p{margin:0 0 .8em;max-width:66ch}em{font-style:italic}a{color:inherit;text-underline-offset:3px}
+.lab{font:500 13px/1.4 var(--m);text-transform:uppercase;letter-spacing:.07em;color:var(--soft);margin:0}
+.soft{color:var(--soft)}.sm{font-size:16px;line-height:1.5}
+svg{display:block;width:100%;height:auto}figure{margin:0;width:100%}svg text{font-family:var(--b);fill:var(--ink)}
+.plan section{border-top:1px solid var(--ink);padding-top:18px;margin-top:52px}
+.plan section>h2{margin-bottom:6px}.plan section>p{margin-bottom:22px}
+.phead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center}
+.scene{font:italic 21px/1.55 var(--b);border-left:1px solid var(--ink);padding-left:18px;margin:22px 0 0;max-width:46ch;white-space:pre-line}
+.vals{font:400 27px/1.25 var(--d);margin:16px 0 0}
+.goal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:14px 36px;padding:24px 0;border-top:1px solid var(--rule)}
+.goal:first-of-type{border-top:0;padding-top:12px}.goal h3{margin-bottom:8px}
+dl{margin:0;display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:8px 18px}dt{color:var(--soft)}dd{margin:0}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:4px 0 20px}
+.days span{border:1px solid var(--rule);border-radius:2px;min-height:48px;padding:5px 2px;text-align:center;font-size:15px;line-height:1.2;color:var(--soft)}
+.days .on{background:var(--ochre);border-color:var(--ochre);color:#1a1410}.days small{display:block;font-size:14px}
+.weeks{display:flex;gap:4px;margin:6px 0 24px}.weeks div{border:1px solid var(--ink);border-radius:2px;padding:9px 11px;font-size:16px;line-height:1.4}
+.weeks b{display:block;font:500 13px/1.4 var(--m);color:var(--soft);margin-bottom:3px}
+.q{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr);gap:10px 34px;padding:20px 0;border-top:1px solid var(--rule)}.q:first-of-type{border-top:0}
+.q h3{margin-bottom:4px}.q p{margin-bottom:.6em}.qg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:6px 28px;font-size:17px;line-height:1.5}.q .st{font:italic 24px/1.2 var(--d);margin-bottom:4px}
+.tr{margin:0 0 24px}.tr h3{font-size:23px;margin-bottom:8px}.tq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.wk{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:3px}
+.wk button,.wk i{display:block;height:30px;padding:0;border:1px solid var(--rule);border-radius:1px;background:none;cursor:pointer}
+.wk .tf{background:var(--ochre);border-color:var(--ochre)}.wk .ts{background:linear-gradient(to top,var(--ochre) 50%,transparent 50%);border-color:var(--ochre)}
+.wk .tx{border-color:var(--ink);background:linear-gradient(var(--ink),var(--ink)) center/55% 1px no-repeat}
+table{width:100%;border-collapse:collapse;font-size:16px}th{text-align:left;font-weight:400;color:var(--soft)}th,td{border-bottom:1px solid var(--rule);padding:8px 10px 8px 0;vertical-align:top}
+ul.pl{margin:0;padding:0;list-style:none}ul.pl li{padding:7px 0;border-bottom:1px solid var(--rule)}ul.pl li:last-child{border:0}
+@media(max-width:760px){.phead,.goal,.q{grid-template-columns:minmax(0,1fr)}.phead figure{order:-1}.weeks{flex-direction:column}.tq{grid-template-columns:minmax(0,1fr)}.goal{gap:14px}dl{grid-template-columns:minmax(0,1fr);gap:0}dt{font-size:16px}dd{margin-bottom:10px}}
+/*end*/
+html{scroll-padding-top:70px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.wrap{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:9}
+header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:8;background:var(--paper);border-bottom:1px solid var(--ink)}
+.bar .in{display:flex;align-items:center;gap:14px;min-height:54px;flex-wrap:nowrap}
+.strip{flex:1;display:flex;gap:3px;height:44px;align-items:center}
+.strip button{height:44px;padding:0;border:0;background:none;display:flex;align-items:center;flex-basis:0}
+.strip button::before{content:"";display:block;width:100%;height:9px;border:1px solid var(--ink);border-radius:1px}
+.strip .done::before{background:var(--ochre)}.strip .cur::before{height:17px;background:var(--ink)}.strip .gap{margin-left:9px}
+.tbtn{border:0;background:none;min-height:44px;padding:0 4px;white-space:nowrap;font-size:16px;font-variant-numeric:tabular-nums;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule)}
+.stat{font-size:15px;color:var(--soft);white-space:nowrap}
+.btn{border:1px solid var(--ink);background:none;border-radius:3px;min-height:48px;padding:9px 20px;font-size:18px;line-height:1.25;text-align:left}
+.btn.p{background:var(--ink);color:var(--paper)}.btn:hover{text-decoration:underline;text-underline-offset:4px}.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(20px,4vw,64px);align-items:center;padding-block:clamp(20px,3vw,44px)}
+.cover p{font-size:20px}.cover .row{margin-top:22px}
+.toc{display:grid;grid-template-columns:1fr 1fr;gap:34px 64px;border-top:1px solid var(--ink);padding-block:28px 44px}
+.toc h3{margin-bottom:10px}.toc button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;width:100%;min-height:44px;align-items:center;text-align:left;border:0;border-bottom:1px solid var(--rule);background:none;padding:6px 0;line-height:1.3}
+.toc button:hover span:first-child{text-decoration:underline;text-underline-offset:4px}.toc .tick::before{content:"❦ ";color:var(--ochre)}
+.about{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;border-top:1px solid var(--ink);padding-block:26px 64px}.about h3{font-size:25px;margin-bottom:8px}
+.leaf{display:grid;grid-template-columns:minmax(0,300px) minmax(0,720px);gap:22px clamp(28px,5vw,76px);padding-block:36px 20px;justify-content:center}
+.leaf>.hd{grid-column:1/-1;border-bottom:1px solid var(--ink);padding-bottom:16px}.hd h2{margin-top:6px}
+.marg{font-size:17px;line-height:1.5;color:var(--soft)}.marg p{margin-bottom:.7em}.marg .src{font-style:italic;font-size:16px}
+.marg details{border-top:1px solid var(--rule);margin-top:14px;padding-top:10px;color:var(--ink)}.marg summary{cursor:pointer;min-height:32px;font:400 23px/1.3 var(--d)}
+.marg blockquote{margin:0 0 12px;font-style:italic}.marg blockquote b{font-style:normal;font-weight:500;display:block;color:var(--soft)}
+.bars{margin:12px 0}.bars div{margin-bottom:7px;font-size:16px}.bars i{display:block;height:11px;background:var(--ochre);margin-top:2px}.bars div+div i{background:none;border:1px solid var(--ink)}
+.f{margin:0 0 24px}.f>label,.f>.q1,legend{display:block;font-size:19px;line-height:1.4;font-weight:500;margin-bottom:6px;padding:0}
+.f .hint{font-size:16px;color:var(--soft);margin:-2px 0 7px;line-height:1.45}
+input[type=text],input[type=number],input[type=time],select,textarea{width:100%;background:var(--leaf);border:0;border-bottom:1px solid var(--ink);border-radius:2px 2px 0 0;padding:11px 12px;min-height:48px;font-size:18px;line-height:1.5}
+textarea{resize:vertical;field-sizing:content;min-height:84px;display:block}textarea:disabled{opacity:.45}
+::placeholder{color:var(--soft);opacity:.75;font-style:italic}
+fieldset{border:0;margin:0 0 8px;padding:0}
+.seg{display:flex;gap:4px}.seg button{flex:1;min-height:44px;border:1px solid var(--rule);background:none;border-radius:2px;padding:2px;font-variant-numeric:tabular-nums}
+.ch{display:flex;flex-wrap:wrap;gap:7px}.ch button{min-height:44px;border:1px solid var(--rule);background:none;border-radius:3px;padding:6px 13px;line-height:1.25;text-align:left;font-size:17px}
+[aria-pressed=true]{background:var(--ink)!important;color:var(--paper);border-color:var(--ink)!important}
+.ch button:hover,.seg button:hover{border-color:var(--ink)}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--soft);margin-top:4px}
+.note{border:1px solid var(--ink);border-radius:3px;padding:13px 16px;margin:0 0 20px;font-size:17px;line-height:1.5}.note p:last-child{margin:0}
+.card{border-top:1px solid var(--ink);padding-top:18px;margin-top:34px}.card:first-child{border:0;margin:0;padding:0}.card>h3{margin-bottom:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
+.ar{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr);gap:4px 20px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);line-height:1.3}
+.ar label{font-size:15px;color:var(--soft);display:flex;justify-content:space-between}.ar output{color:var(--ink);font-variant-numeric:tabular-nums}
+input[type=range]{appearance:none;width:100%;height:32px;background:none;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:1px;background:var(--ink)}input[type=range]::-moz-range-track{height:1px;background:var(--ink)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:22px;height:22px;margin-top:-11px;background:var(--ochre);border:1px solid var(--ink);border-radius:50%}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;background:var(--ochre);border:1px solid var(--ink);border-radius:50%}
+input[type=range].un::-webkit-slider-thumb{background:var(--paper)}input[type=range].un::-moz-range-thumb{background:var(--paper)}
+.stick{position:sticky;top:calc(54px + env(safe-area-inset-top,0px));z-index:2;background:var(--paper);padding:8px 0;border-bottom:1px solid var(--rule)}.stick svg{margin:0 auto;width:min(100%,48vh,420px)}
+.hb{margin:0 0 20px}.hb div{margin-bottom:8px}.hb i{display:block;height:16px;border:1px solid var(--ink)}.hb .on{background:var(--ochre)}
+nav.ft{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--ink);padding-block:18px 60px;flex-wrap:wrap}
+.pad{padding-block:36px 70px}.log{border-bottom:1px solid var(--rule)}.log summary{cursor:pointer;min-height:48px;padding:10px 0;display:flex;justify-content:space-between;gap:12px}.log .bd{padding:6px 0 18px}
+.ol{padding-left:0;list-style:none;margin:0}.ol li{padding:10px 0;border-bottom:1px solid var(--rule);font-size:17px;line-height:1.45}
+.keep{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:4px 16px;align-items:center;margin-bottom:10px}
+@media(max-width:900px){.leaf{grid-template-columns:minmax(0,1fr)}.leaf>*{max-width:720px}.about{grid-template-columns:1fr;gap:18px}}
+@media(max-width:760px){.cover{grid-template-columns:minmax(0,1fr)}.cover figure{order:-1;max-width:430px;margin:0 auto}.toc,.two{grid-template-columns:minmax(0,1fr)}.ar{grid-template-columns:1fr 1fr}.ar>span{grid-column:1/-1;font-weight:500}.keep{grid-template-columns:minmax(0,1fr)}.stat{display:none}.strip{gap:2px}.bar .in{gap:9px}}
+</style>
+<header class="bar"><div class="wrap in" id="bar"></div></header>
+<main id="app"></main>
+<div id="live" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
+<script>{
+const Y=2027,L=2026,LS='year-workbook-2027';
+const AREAS=[['mind','Mental and emotional health','Mind'],['body','Physical health and sleep','Body'],['meaning','Meaning and spiritual life','Meaning'],['work','Work and money','Work'],['love','Love and family','Love'],['friends','Friends and community','Friends'],['home','Daily habits and home','Habits'],['play','Hobbies, play and rest','Play']];
+const AN=Object.fromEntries(AREAS.map(a=>[a[0],a[1]]));
+const VALS=[['People',['Love','Family','Friendship','Kindness','Belonging','Fairness']],['Growth',['Learning','Curiosity','Creativity','Courage','Skill','Adventure']],['Steadiness',['Health','Security','Honesty','Discipline','Responsibility','Simplicity']],['Meaning',['Faith','Service','Beauty','Freedom','Nature','Play']]];
+const W5=['I have felt cheerful and in good spirits','I have felt calm and relaxed','I have felt active and vigorous','I woke up feeling fresh and rested','My daily life has been filled with things that interest me'];
+const W5A=['At no time','Some of the time','Less than half of the time','More than half of the time','Most of the time','All of the time'];
+const SL=['In most ways my life is close to my ideal','The conditions of my life are excellent','I am satisfied with my life','So far I have gotten the important things I want in life','If I could live my life over, I would change almost nothing'];
+const SLA=['','Strongly disagree','Disagree','Slightly disagree','Neither agree nor disagree','Slightly agree','Agree','Strongly agree'];
+// t goal, d December result, a weekly action, m minutes, s smallest version, k knows how, w ways to test, e evidence
+const START={
+mind:[{t:'Do one rewarding activity three times a week',d:'I do things I enjoy even in a low week, without waiting to feel ready.',a:'do one planned activity that I enjoy or that matters to me',m:30,s:'ten minutes of it',k:'y',e:'Planning rewarding activities, a method called behavioural activation, reduced depression in 22 trials (Pim Cuijpers and colleagues, 2023).'},
+{t:'Find one calming practice that works for me',d:'I have one practice I trust when stress is high.',a:'practise the method I am testing that month',m:10,s:'three slow breaths, sitting down',k:'n',w:'slow breathing, a short guided meditation, ten minutes of writing'}],
+body:[{t:'Move for 30 minutes on three mornings a week',d:'I move in most weeks without having to argue with myself.',a:'walk, run or lift for 30 minutes',m:30,s:'ten minutes, or once around the block',k:'y',e:'Morning habits usually became stronger than evening ones in a review of 20 studies (Ben Singh and colleagues, 2024).'},
+{t:'Get up at the same time every day',d:'I wake up rested on most days.',a:'get up at my fixed time and go outside for ten minutes',m:10,s:'get up within 30 minutes of the time',k:'y'},
+{t:'Add one vegetable or protein to lunch',d:'I eat food that gives me steady energy.',a:'add one vegetable or one protein to lunch',m:10,s:'one handful of something fresh',k:'y',e:'Plans that add a healthy food worked better than plans that cut an unhealthy one: 0.51 against 0.29 (Marieke Adriaanse and colleagues, 2011).'}],
+meaning:[{t:'Take one 15-minute walk a week to notice something larger than me',d:'I feel part of something larger, and I know where to go to feel it.',a:'walk for 15 minutes with my phone away and look for something vast or new',m:15,s:'five minutes outside, looking up',k:'y',e:'In an eight-week trial, walks like this raised feelings such as compassion and lowered daily distress (Virginia Sturm and colleagues, 2022).'},
+{t:'Protect one weekly practice that makes life feel worthwhile',d:'This practice has a place in my week that other things do not take.',a:'keep my practice, such as prayer, service, study or time in nature',m:60,s:'fifteen minutes of it',k:'y'}],
+work:[{t:'Improve one part of my job every week',d:'More of my working week is spent on work I am good at.',a:'change one task, or ask one person for help or feedback',m:30,s:'send one message',k:'y',e:'Training people to reshape their own jobs raised work engagement across 14 studies (Bogdan Oprea and colleagues, 2019).'},
+{t:'Finish each workday with a five-minute list',d:'Work ends when I say it ends.',a:'write tomorrow’s three tasks, then close work for the day',m:5,s:'write one line and close the laptop',k:'y',e:'People who mentally leave work in the evening report less fatigue and better sleep (Johannes Wendsche and Andrea Lohmann-Haislah, 2017).'},
+{t:'Save a fixed share of every paycheck automatically',d:'My savings grow without a monthly decision.',a:'check that the automatic transfer ran and look at the balance',m:10,s:'look at the balance',k:'y',e:'At one company, a plan that raised savings with each pay raise took workers from 3.5% to 13.6% of pay (Richard Thaler and Shlomo Benartzi, 2004).'},
+{t:'Find the kind of work that suits me best',d:'I know which direction suits me, and I am moving in it.',a:'spend one session on the direction I am testing that month',m:60,s:'send one message or read for fifteen minutes',k:'n',w:'talk with three people who do the work, take one small paid project, finish one short course'}],
+love:[{t:'Spend ten phone-free minutes together every evening',d:'We know what is happening in each other’s lives.',a:'put the phones away and ask about one stress and one good thing',m:10,s:'one question, and listen to the whole answer',k:'y',e:'Couples who handle stress as a team are more satisfied: r = 0.45 across 72 samples (Mariana Falconier and colleagues, 2015). This is a link, not proof of cause.'},
+{t:'Give one hour a week to one family member at a time',d:'Each person in my family gets my full attention every week.',a:'spend one hour with one person, doing something they choose',m:60,s:'fifteen minutes with my phone in another room',k:'y'},
+{t:'Meet one new person every week',d:'I spend time with someone I like and respect.',a:'go to one coffee, class or event where I could meet someone',m:90,s:'start one conversation',k:'y'}],
+friends:[{t:'See one friend at the same time every week',d:'I have two or three friends I see without having to arrange it each time.',a:'meet one friend in person',m:90,s:'a ten-minute call',k:'y',e:'One study estimated about 50 hours together to become casual friends, and more than 200 to become close (Jeffrey Hall, 2019).'},
+{t:'Do one deliberate kind act a week',d:'I notice what people near me need.',a:'help one neighbour, friend or stranger on purpose',m:20,s:'send one message of thanks',k:'y',e:'Kind acts raised the giver’s own wellbeing a little: 0.28 (Oliver Scott Curry and colleagues, 2018).'}],
+home:[{t:'Plan each week for 15 minutes on Sunday',d:'I start every Monday knowing what matters that week.',a:'look at the calendar and place my three most important things',m:15,s:'choose one thing for Monday',k:'y'},
+{t:'Charge my phone in the kitchen at night',d:'My evenings end with rest.',a:'plug the phone in the kitchen and read in bed',m:20,s:'phone across the room',k:'y'},
+{t:'Reset the home for ten minutes every evening',d:'I wake up to a clear kitchen and a clear table.',a:'clear the kitchen and the table',m:10,s:'clear one surface',k:'y'}],
+play:[{t:'Give two sessions a week to a hobby, with no target',d:'I have something I do only because I love it.',a:'spend an hour on my hobby without measuring it',m:60,s:'fifteen minutes, or set out the materials',k:'y',e:'Having a hobby went with fewer depressive symptoms and more happiness among 93,263 older adults in 16 countries (Hei Wan Mak and colleagues, 2023). This is a link, not proof of cause.'},
+{t:'Find a craft I want to keep doing',d:'I make things with my hands most weeks.',a:'spend one session on the craft I am testing that month',m:60,s:'fifteen minutes, or set out the materials',k:'n',w:'a beginner class, a friend who can teach me, a book and a kitchen table'}]};
+const KINDS=[['skill','I do not know how to do it well yet','Find the first step you can learn in one session. Book one lesson, video or friend who can show you.'],
+['energy','I am too tired, or my body is not ready','Make the smallest version smaller. Move it to the time of day when you have the most energy.'],
+['place','My schedule or surroundings get in the way','Prepare it the night before. Leave one object in plain sight that starts the action, such as shoes by the door.'],
+['people','Nobody around me does this, or someone needs me','Ask one person to do it with you, or tell the person who needs you when you will be busy and when you will be back.'],
+['why','I stop believing that it matters','Put your December sentence where you will see it, and read it before you start.'],
+['feel','I do not feel like it in the moment','Pair it with something you enjoy, such as a podcast, and allow that only during the practice. Begin with two minutes.']];
+const EX={name:'Ana',w0:3,w1:3,w2:2,w3:2,w4:3,s0:5,s1:5,s2:5,s3:5,s4:4,vals:['Family','Learning','Health'],
+essay:'With my family I can stop performing. In March I turned my phone off for a whole Sunday and we cooked for six hours. Nobody took a picture, and I still think about it.',
+imp_mind:8,liv_mind:5,imp_body:9,liv_body:4,imp_meaning:5,liv_meaning:4,imp_work:8,liv_work:6,imp_love:10,liv_love:5,imp_friends:6,liv_friends:4,imp_home:5,liv_home:5,imp_play:8,liv_play:3,focus:['body','love','play'],
+drop0:'Finishing the online certificate that I have restarted three times',drop0m:'go',drop1:'Learning Portuguese',drop1m:'pause',
+scene:'I wake at 6:30, before the alarm, with the window open. I walk for half an hour while it is still cool. Work ends at 5:30 and stays ended. After dinner the phones are in the kitchen and Leo tells us about school. There is clay under my nails.',
+g0_area:'body',g0_title:'Move for 30 minutes on three mornings a week',g0_dir:'I move in most weeks without having to argue with myself.',g0_want:6,g0_should:3,g0_know:'y',g0_act:'walk or run for 30 minutes',g0_days:[0,2,4],g0_time:'06:45',g0_min:30,g0_place:'from the front door, right after coffee',g0_small:'ten minutes, or once around the block',g0_mile:'I have gone out on at least 30 mornings',g0_out:'I have energy at four in the afternoon and I am patient at dinner.',g0_obs:'I go to bed late and turn off the alarm',g0_kind:'place',g0_then:'put on the shoes beside the bed and walk to the corner. After that I may go home.',g0_skip:1,
+g1_area:'love',g1_title:'Spend ten phone-free minutes together every evening',g1_dir:'We know what is happening in each other’s lives.',g1_want:7,g1_should:2,g1_know:'y',g1_act:'put the phones away and ask about one stress and one good thing',g1_days:[0,1,2,3,6],g1_time:'19:30',g1_min:10,g1_place:'at the table, right after dinner',g1_small:'one question, and listen to the whole answer',g1_mile:'Leo reminds us when we forget',g1_out:'We laugh on weekdays, and not only on holidays.',g1_obs:'One of us is still answering work messages',g1_kind:'people',g1_then:'put both phones in the kitchen drawer and ask the question anyway.',g1_skip:2,
+g2_area:'play',g2_title:'Find a craft I want to keep doing',g2_dir:'I make things with my hands most weeks.',g2_want:6,g2_should:1,g2_know:'n',g2_act:'spend one session on the craft I am testing that month',g2_days:[5],g2_time:'10:00',g2_min:60,g2_place:'at the kitchen table, or in class',g2_small:'fifteen minutes, or set out the materials',g2_mile:'I have chosen one craft to keep',g2_ways:'a pottery class, drawing with Sam, a woodcarving book from the library',g2_out:'An hour a week when I do not think about work.',g2_obs:'I feel silly for being a beginner',g2_kind:'feel',g2_then:'play my favourite album and make something bad on purpose for two minutes.',g2_skip:1,
+free:6,pair01:'h',pair02:'n',pair12:'n',keep_mind:'The Sunday call with my father',keep_work:'Stop work at 5:30',keep_friends:'Run with Sam on Tuesdays',keep_home:'Leave alone',keep_meaning:'Leave alone',partner:'Rosa, my first team lead',thx_who:'Sam',thx_what:'You waited for me on every cold Tuesday. You got up an hour early to do that, and I did not say how much it helped.',start:'2027-01-04'};
+const SRC=[
+['Goals about actions work better than goals about results',"Owen Williamson and colleagues (2022). The performance and psychological effects of goal setting in sport. 27 studies, 20 of them not randomised.",'https://doi.org/10.1080/1750984X.2022.2116723',0],
+["New Year's resolutions: starting beats stopping","Martin Oscarsson and colleagues (2020). A large-scale experiment on New Year's resolutions. 1,066 people. People chose their own kind of goal, so this is a link and not proof.",'https://doi.org/10.1371/journal.pone.0234097',1],
+["One-time resolution prompts made no clear difference","Martin Oscarsson and colleagues (28 December 2026). Brief interventions to support New Year's resolutions. Every group had monthly check-ins, so the study did not test the check-ins themselves.",'https://doi.org/10.1371/journal.pone.0356164',1],
+['Checking progress helps','Benjamin Harkin and colleagues (2016). Does monitoring goal progress promote goal attainment? 138 studies, 19,951 people, d = 0.40. Larger when progress was reported to others or written down.','https://doi.org/10.1037/bul0000025',1],
+['Write about values before problems','Clayton Critcher, David Dunning and David Armor (2010). When self-affirmations reduce defensiveness: timing is key. Four experiments.','https://doi.org/10.1177/0146167210369557',1],
+['Review hard events from outside','Elizabeth Murdoch and colleagues (2023). Self-distanced versus self-immersed reflections. 25 experiments, g = 0.19, with uncertain evidence quality.','https://doi.org/10.1002/smi.3199',1],
+['Good result first, then the obstacle, then a plan','Guoxia Wang, Yi Wang and Xiaosong Gai (2021). Mental contrasting with implementation intentions. 24 tests, 15,907 people, g = 0.34, probably smaller after publication bias.','https://doi.org/10.3389/fpsyg.2021.565202',1],
+['Coming back after a missed session','Katherine Milkman and colleagues (2021). Megastudies improve the impact of applied behavioural science. 61,293 gym members. Only 8% of the 54 programmes had a measurable effect after they ended.','https://doi.org/10.1038/s41586-021-04128-4',1],
+['How long a habit takes','Ben Singh and colleagues (2024). Time to form a habit. 20 studies, 2,601 people. Median 59 to 66 days, range 4 to 335. More than half of the studies had a high risk of bias.','https://doi.org/10.3390/healthcare12232488',1],
+['Seven minutes of writing about a disagreement','Eli Finkel and colleagues (2013). A brief intervention to promote conflict reappraisal preserves marital quality over time. 120 couples.','https://doi.org/10.1177/0956797612474938',1],
+['Allowed skips','Marissa Sharif and Suzanne Shu (2017). The benefits of emergency reserves. Summary by UCLA Anderson Review.','https://anderson-review.ucla.edu/emergency-reserves/',1],
+['Wellbeing questions','World Health Organization (2024). The World Health Organization-Five Well-Being Index (WHO-5). Geneva. Licence: CC BY-NC-SA 3.0 IGO.','https://cdn.who.int/media/docs/default-source/mental-health/who-5_english-original4da539d6ed4b49389e3afe47cda2326a.pdf',1],
+['Life satisfaction questions','Ed Diener, Robert Emmons, Randy Larsen and Sharon Griffin (1985). The Satisfaction With Life Scale.','https://www.researchgate.net/publication/258281219_The_Satisfaction_With_Life_Scale',0],
+['Goals you want, goals you feel you should have','Richard Koestner and colleagues (2008). Autonomous motivation, controlled motivation, and goal progress. 11 studies.','https://selfdeterminationtheory.org/SDT/documents/2008_KoestnerOtisPowesPelletierGagnon_JOP.pdf',0],
+['Too many goals at once','Amy Dalton and Stephen Spiller (2012). Too much of a good thing: the benefits of implementation intentions depend on the number of goals.','https://ideas.repec.org/a/oup/jconrs/doi10.1086-664500.html',0],
+['Letting go of goals','Meaghan Barlow, Carsten Wrosch and Jennifer McGrath (2020). Goal adjustment capacities and quality of life. A meta-analysis of links, not causes.','https://www.researchgate.net/publication/333398925_Goal_adjustment_capacities_and_quality_of_life_A_meta-analytic_review',0],
+['Picturing a specific future day','Sarah Rösch, Davide Stramaccia and Roland Benoit (2022). Promoting farsighted decisions via episodic future thinking. 48 articles, g = 0.44.','https://pure.mpg.de/rest/items/item_3278751_7/component/file_3278752/content',0],
+['Importance and action in each area of life','Kelly Wilson and colleagues (2010). The Valued Living Questionnaire. Section 6 uses its method with new wording.','https://scholarworks.wmich.edu/cgi/viewcontent.cgi?article=4115&context=dissertations',0],
+['People plan for a good week','Roger Buehler, Dale Griffin and Michael Ross (1994). Exploring the planning fallacy. Students expected 33.9 days for a thesis that took 55.5.','https://en.wikipedia.org/wiki/Planning_fallacy',0],
+['When you do not know how yet, set a goal to learn','Gerard Seijts and Gary Latham (2005). Learning versus performance goals: when should each be used?','https://www.researchgate.net/publication/284621413_Learning_versus_performance_goals_When_should_each_be_used',0],
+['Six kinds of obstacle','Chris Keyworth and colleagues (2020). A brief measure of capabilities, opportunities and motivations (COM-B).','https://pubmed.ncbi.nlm.nih.gov/32314500/',0]];
+// ---------- helpers on a saved state ----------
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DN=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],DS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+const cap=x=>x?x[0].toUpperCase()+x.slice(1):'',LW=new Set('a an the my we our one two three four five six ten fifteen twenty thirty it there this that when while if at in on from for with after before every each do go put play walk run ride swim lift send write read spend start stop keep get take make call ask tell open close drink eat cook sit stand stretch breathe pray study practise practice practice work change add move plan look listen help meet see talk plug clear clean set choose use try find save check finish shut turn leave come feel being too no not someone somebody nobody everyone people family work once phone'.split(' ')),low=x=>x&&LW.has(x.split(/[\s,.’']/)[0].toLowerCase())?x[0].toLowerCase()+x.slice(1):x||'',dot=x=>{x=(x||'').trim();return x&&!/[.!?…]$/.test(x)?x+'.':x},nod=x=>(x||'').trim().replace(/[.]+$/,'');
+const goals=s=>[0,1,2].filter(g=>(s['g'+g+'_title']||'').trim());
+const short=(s,g)=>(AREAS.find(a=>a[0]===s['g'+g+'_area'])||[,,'Goal'])[2];
+const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.at(-1);
+const days=a=>{a=[...(a||[])].sort((x,y)=>x-y);if(a.length===7)return'Every day';if(a.join()==='0,1,2,3,4')return'Monday to Friday';return list(a.map(d=>DN[d]))};
+const tm=t=>{if(!t)return'';const [h,m]=t.split(':').map(Number);return `${h%12||12}:${String(m).padStart(2,'0')} ${h<12?'am':'pm'}`};
+const when=(s,g)=>{const k='g'+g+'_';return [days(s[k+'days']),s[k+'time']&&'at '+tm(s[k+'time'])].filter(Boolean).join(' ')+(s[k+'place']?', '+low(nod(s[k+'place'])):'')};
+const hours=(s,g)=>(s['g'+g+'_days']||[]).length*(+s['g'+g+'_min']||0)/60;
+const hr=h=>{h=Math.round(h*10)/10;return h+(h===1?' hour':' hours')};
+const PAIR=[[0,1],[0,2],[1,2]];
+const delayed=(s,g)=>PAIR.some(([a,b])=>s['pair'+a+b]==='c'&&s['fix'+a+b]===(a===g?'a':b===g?'b':0)&&s['g'+a+'_title']&&s['g'+b+'_title']);
+const fd=(t,o={day:'numeric',month:'long'})=>new Date(t).toLocaleDateString('en-GB',{...o,timeZone:'UTC'});
+const iso=t=>new Date(t).toISOString().slice(0,10),un=i=>{const [a,b,c]=i.split('-').map(Number);return Date.UTC(a,b-1,c)};
+const nextMon=()=>{const t=todayT(),d=(new Date(t).getUTCDay()+6)%7;const n=d?t+(7-d)*DAY:t;return Math.max(n,Date.UTC(Y,0,4))};
+const startOf=s=>s.start?un(s.start):nextMon(),APR=Date.UTC(Y,3,5);
+const gstart=(s,g)=>delayed(s,g)?Math.max(APR,startOf(s)):startOf(s);
+const w5=(s,x='')=>{let t=0;for(let i=0;i<5;i++){const v=s['w'+i+x];if(v==null)return null;t+=+v}return t*4};
+const sl=(s,x='')=>{let t=0;for(let i=0;i<5;i++){const v=s['s'+i+x];if(v==null)return null;t+=+v}return t};
+const ways=s=>x=>(s[x]||'').split(/[,\n;]+/).map(t=>t.trim()).filter(Boolean);
+function qtext(s,g,q){const k='g'+g+'_',n=stage(s,g,q),f=x=>s[k+x]||'';const ml=f('mile')?` By ${fd(mileT(s,g))}: ${nod(f('mile'))}.`:'';const w=ways(s)(k+'ways');
+ return {Wait:`Do nothing yet. This goal starts on ${fd(APR)} so that it does not compete with another goal for time.`,
+ Start:`${cap(nod(f('act')))||'Do the weekly action'}. Begin with the smallest version and move up when it feels easy.${ml}`,
+ Test:`Try ${w.length>1?'these ways, a few weeks each: '+list(w):'different ways, a few weeks each'}. Write one line after each: what worked, and would I do it again?${ml}`,
+ Extend:'Change one thing only: a little longer, a little harder, or one more day. Keep the same time and place.',
+ Choose:'Keep the way that worked best. Give it a fixed day, time, place and smallest version, and stop testing.',
+ Protect:`Expect travel, heat, guests and full weeks. Keep the days and use the smallest version: ${nod(low(f('small')))||'two minutes of it'}.`,
+ Build:'Do the version you chose every week. When it feels easy, change one thing only.',
+ Decide:`Read your December sentence again: “${nod(f('dir'))}.” Then decide to keep this goal, change it or finish it.`}[n]}
+const mileT=(s,g)=>delayed(s,g)||startOf(s)>Date.UTC(Y,1,20)?Date.UTC(Y,5,30):Date.UTC(Y,2,31);
+function periods(s,g){const k='g'+g+'_',a=gstart(s,g),sm=low(nod(s[k+'small']))||'two minutes of it',ac=low(nod(s[k+'act']))||'the weekly action';
+ let p;if(s[k+'know']==='n'){const w=ways(s)(k+'ways');p=[0,1,2].map(i=>[4,`Test ${w[i]||'way '+(i+1)}. At the end, write one line about it.`])}
+ else p=[[2,`Smallest version only: ${sm}. The aim is to arrive on the day.`],[2,'Do the full version when it feels easy. The smallest version still counts.'],[6,`Full version: ${ac}.`],[2,'Ask: do I now start without deciding? Habits took a median of about two months in studies, and some people needed far longer.']];
+ let w=0;return p.map(([n,t])=>{const r={n,t,a:a+w*7*DAY,b:a+(w+n)*7*DAY-DAY,l:n===1?`Week ${w+1}`:`Weeks ${w+1} to ${w+n}`};w+=n;return r})}
+const QN=['January to March','April to June','July to September','October to December'];
+function planHTML(s,mode){const gs=goals(s),live=mode==='live',file=mode==='file',st=startOf(s),v=(s.vals||[]);
+ const others=AREAS.filter(a=>!gs.some(g=>s['g'+g+'_area']===a[0]));
+ const kept=others.filter(a=>s['keep_'+a[0]]&&!/^leave alone$/i.test(s['keep_'+a[0]])),left=others.filter(a=>!kept.includes(a));
+ const love=gs.some(g=>s['g'+g+'_area']==='love');
+ let h=`<div class="plan"><div class="phead"><div><p class="lab">Starts ${fd(st,{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</p><h1>${s.name?esc(s.name)+'’s 2027 plan':'My 2027 plan'}</h1>${v.length?`<p class="vals">${v.map(esc).join(' · ')}</p>`:''}${s.scene?`<p class="scene">${esc(s.scene)}</p><p class="soft sm" style="margin:8px 0 0 19px">A Tuesday in December 2027</p>`:''}</div>
+ <figure>${wheel(s,{goals:1,sun:1,file,alt:'The year as a wheel. Each ring is one goal, divided into four quarters. Diamonds mark the monthly check-ins.'})}<figcaption class="soft sm" style="text-align:center;margin-top:8px">Each ring is one goal. Each diamond is a monthly check-in.</figcaption></figure></div>`;
+ h+=`<section><h2>${gs.length===1?'My goal':'My '+['','','two','three'][gs.length]+' goals'}</h2>`;
+ gs.forEach(g=>{const k='g'+g+'_',f=x=>s[k+x]||'',kd=KINDS.find(x=>x[0]===f('kind')),r=[];
+  r.push(['Every week',cap(dot(f('act')))]);if((f('days')||[]).length)r.push(['When and where',when(s,g)+(f('min')?`. ${f('min')} minutes.`:'.')]);
+  if(f('know')==='n'&&f('ways'))r.push(['Ways to test',cap(dot(list(ways(s)(k+'ways'))))]);
+  r.push(['Smallest version',cap(dot(f('small')))]);r.push(['If–then plan',f('obs')&&f('then')?`If ${low(nod(f('obs')))}, then I will ${low(dot(f('then')))}`:'']);
+  if(kd)r.push(['Make it easier',kd[2]]);r.push(['Allowed skips',f('skip')===''?'':f('skip')==0?'None':`${f('skip')==1?'One':'Two'} a week, for days with real trouble.`]);
+  r.push([`By ${fd(mileT(s,g))}`,cap(dot(f('mile')))]);r.push(['What I get from it',cap(dot(f('out')))]);
+  h+=`<article class="goal"><div><p class="lab">${esc(AN[f('area')]||'Goal')}${delayed(s,g)?' · starts 5 April':''}</p><h3>${esc(f('title'))}</h3><p>${esc(f('dir'))}</p></div><dl>${r.filter(x=>x[1]).map(x=>`<dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join('')}</dl></article>`});
+ h+=`</section><section><h2>My week</h2><p>${hr(gs.reduce((t,g)=>t+hours(s,g),0))} a week in total${s.free?`, from about ${hr(+s.free)} free in a difficult week`:''}.</p>${gs.map(g=>weekRow(s,g)).join('')}</section>`;
+ h+=`<section><h2>The first twelve weeks</h2><p>Each box is as wide as the number of weeks it lasts.</p>${gs.map(g=>`<h3>${esc(s['g'+g+'_title'])}</h3><div class="weeks">${periods(s,g).map(p=>`<div style="flex:${p.n}"><b>${p.l}<br>${fd(p.a,{day:'numeric',month:'short'})} – ${fd(p.b,{day:'numeric',month:'short'})}</b>${esc(p.t)}</div>`).join('')}</div>`).join('')}</section>`;
+ h+=`<section><h2>The year, quarter by quarter</h2>${QN.map((n,q)=>{const ms=[0,1,2].map(i=>q*3+i),ex=[];
+   ex.push(['Mark the eight areas again and compare them with January.','Mark the eight areas again. Answer the ten questions from section 1 again. Decide on the goals you paused.','Mark the eight areas again. Ask of each goal: is it still worth the effort?','Answer the ten questions from section 1 for the last time, then open a new workbook.'][q]);
+   if(love&&q)ex.push(`If you live with a partner: in ${['','April','August','December'][q]}, write for seven minutes about a recent disagreement, as a neutral person who wants the best for both of you would see it.`);
+   return `<div class="q"><div><h3>${n}</h3><p class="soft sm">Check-ins on ${list(ms.map(m=>fd(lastSun(m),{day:'numeric',month:'short'})))}</p></div><div><div class="qg">${gs.map(g=>`<div><p class="st">${stage(s,g,q)}</p><p><strong style="font-weight:500">${esc(s['g'+g+'_title'])}.</strong> ${esc(qtext(s,g,q))}</p></div>`).join('')}</div><p class="soft" style="max-width:none">At the ${fd(lastSun(q*3+2))} check-in: ${esc(ex.join(' '))}</p></div></div>`}).join('')}</section>`;
+ h+=`<section><h2>When I miss a day</h2><p style="font-size:21px">Do the smallest version on the next planned day. Do not add extra to make up for it. One missed day changes very little; the next day is the one to protect.</p><p class="soft sm">In a study of 61,293 gym members and 54 programmes, the best result came from a small reward for returning after a missed workout (Katherine Milkman and colleagues, 2021).</p></section>`;
+ h+=tracker(s,mode);
+ h+=`<section><h2>Monthly check-ins</h2><p>Two minutes on the last Sunday of each month.${s.partner?` Then send one line to ${esc(nod(s.partner))}.`:''}</p>${file?`<table><thead><tr><th>Date</th><th>Done, %</th><th>What got in the way</th><th>One change for next month</th></tr></thead><tbody>${MON.map((m,i)=>`<tr><td>${fd(lastSun(i))}</td><td>${esc(s['m'+i+'_pct']??'')}</td><td style="width:34%">${esc(s['m'+i+'_got'])}</td><td style="width:34%">${esc(s['m'+i+'_chg'])}</td></tr>`).join('')}</tbody></table>`:live?`<div data-r="score"></div>${MON.map((m,i)=>logRow(s,i)).join('')}`:`<p class="soft">${MON.map((m,i)=>fd(lastSun(i),{day:'numeric',month:'short'})).join(' · ')}</p>`}</section>`;
+ const dr=[0,1].filter(i=>s['drop'+i]);
+ h+=`<section><h2>Everything else</h2><div class="goal"><div><h3>Keep steady</h3><p class="soft">Small things that already work.</p></div><div>${kept.length?`<ul class="pl">${kept.map(a=>`<li>${esc(a[1])}: ${esc(low(dot(s['keep_'+a[0]])))}</li>`).join('')}</ul>`:''}${left.length?`<p class="soft" style="margin-top:10px">Not working on this year, on purpose: ${esc(list(left.map(a=>a[1].toLowerCase())))}.</p>`:''}</div></div>
+ ${dr.length?`<div class="goal"><div><h3>Put down</h3></div><ul class="pl">${dr.map(i=>`<li>${esc(dot(s['drop'+i]))} <span class="soft">${s['drop'+i+'m']==='pause'?`Paused until ${fd(lastSun(5))}.`:'Let go.'}</span></li>`).join('')}</ul></div>`:''}
+ ${s.learn?`<div class="goal"><div><h3>Keep from 2026</h3></div><p>${esc(s.learn)}</p></div>`:''}
+ ${s.thx_what?`<div class="goal"><div><h3>Thank you${s.thx_who?', '+esc(nod(s.thx_who)):''}</h3></div><p>${esc(s.thx_what)}</p></div>`:''}</section></div>`;
+ return h}
+const weekRow=(s,g)=>`<p style="margin:0 0 4px"><strong style="font-weight:500">${esc(s['g'+g+'_title'])}</strong></p><div class="days">${DS.map((d,i)=>{const on=(s['g'+g+'_days']||[]).includes(i);return `<span class="${on?'on':''}">${d}${on?`<small>${esc((tm(s['g'+g+'_time'])||(s['g'+g+'_min']||'')+' min').replace(' am','').replace(' pm',''))}</small>`:''}</span>`}).join('')}</div>`;
+const WN={f:'full version',s:'smallest version',x:'missed'};
+function tracker(s,mode){const st=startOf(s),gs=goals(s);return `<section><h2>Year tracker</h2><p>One box is one week, in four quarters.${mode==='live'?' Tap once for the full version, twice for the smallest version, three times for a missed week.':mode==='file'?' Fill the box for the full version, half of it for the smallest version, and draw a line for a missed week.':''}</p><div ${mode==='live'?'data-r="back"':''}></div>${gs.map(g=>{let o='';for(let q=0;q<4;q++){o+='<div class="wk">';for(let w=0;w<13;w++){const t=Date.UTC(Y,0,4)+(q*13+w)*7*DAY;if(t>Date.UTC(Y,11,27))break;const k=`t${g}_${q*13+w}`,c=s[k]||'',off=t<gstart(s,g);o+=mode==='live'&&!off?`<button id="${k}" data-wk="${k}" class="t${c}" title="Week of ${fd(t)}" aria-label="Week of ${fd(t)}: ${WN[c]||'empty'}"></button>`:`<i class="t${c}" ${off?'style="opacity:.35;border-style:dashed"':''}></i>`}o+='</div>'}return `<div class="tr"><h3>${esc(s['g'+g+'_title'])}</h3><div class="tq">${o}</div></div>`}).join('')}</section>`}
+function planText(s){const gs=goals(s);return `${s.name?s.name+'’s':'My'} 2027 plan\n\n`+gs.map(g=>{const k='g'+g+'_';return `${s[k+'title']}\nEvery week: ${nod(s[k+'act'])}\nWhen: ${when(s,g)}\nSmallest version: ${nod(s[k+'small'])}\nIf ${low(nod(s[k+'obs']))}, then I will ${low(nod(s[k+'then']))}.\nBy ${fd(mileT(s,g))}: ${nod(s[k+'mile'])}\n`}).join('\n')+`\nMonthly check-ins: ${MON.map((m,i)=>fd(lastSun(i))).join(', ')}`}
+function partnerText(s){const gs=goals(s);return `Hi ${nod((s.partner||'').split(',')[0])||'there'}, I am working on ${gs.length===1?'one thing':gs.length+' things'} in 2027, and your opinion matters to me. May I send you one line on the last Sunday of each month about how it went? You do not need to do anything except read it.\n\n${gs.map(g=>`- ${nod(s['g'+g+'_title'])}: ${low(nod(s['g'+g+'_act']))}, ${low(days(s['g'+g+'_days']))}`).join('\n')}\n\nThe first one comes on ${fd(firstCheck(s))}.`}
+const firstCheck=s=>{const a=startOf(s);for(let m=0;m<12;m++)if(lastSun(m)>=a+6*DAY)return lastSun(m);return lastSun(11)};
+function icsFile(s){const e=x=>String(x||'').replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/([,;])/g,'\\$1'),z=t=>iso(t).replace(/-/g,''),BD=['MO','TU','WE','TH','FR','SA','SU'],o=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//2027 year workbook//EN','CALSCALE:GREGORIAN'];
+ const stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,'');const ev=(id,l)=>o.push('BEGIN:VEVENT','UID:'+id+'-'+stamp+'@year-workbook','DTSTAMP:'+stamp,...l,'END:VEVENT');
+ goals(s).forEach(g=>{const k='g'+g+'_',ds=[...(s[k+'days']||[])].sort((a,b)=>a-b);if(!ds.length)return;const d=gstart(s,g)+ds[0]*DAY,t=s[k+'time'];
+  ev('goal'+g,[t?`DTSTART:${z(d)}T${t.replace(':','')}00`:`DTSTART;VALUE=DATE:${z(d)}`,t?`DURATION:PT${Math.max(5,+s[k+'min']||15)}M`:'DURATION:P1D',`RRULE:FREQ=WEEKLY;BYDAY=${ds.map(i=>BD[i]).join()};UNTIL=${Y}1231${t?'T235959':''}`,'SUMMARY:'+e(s[k+'title']),'LOCATION:'+e(s[k+'place']),'DESCRIPTION:'+e(`${cap(dot(s[k+'act']))}\nSmallest version: ${dot(s[k+'small'])}\nIf ${low(nod(s[k+'obs']))}, then I will ${low(dot(s[k+'then']))}`)])});
+ for(let m=0;m<12;m++){const t=lastSun(m);if(t<startOf(s))continue;ev('check'+m,[`DTSTART:${z(t)}T180000`,'DURATION:PT10M',`SUMMARY:${m===5||m===11?'Half-year':m%3===2?'Quarter':'Monthly'} check-in: 2027 workbook`.replace(m===11?'Half-year':'~','Year-end'),'DESCRIPTION:'+e('How much did I do, in percent? What got in the way? What is one change for next month?'+(s.partner?` Send one line to ${nod(s.partner)}.`:'')),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Check-in','TRIGGER:PT0M','END:VALARM'])}
+ o.push('END:VCALENDAR');const enc=new TextEncoder();return o.filter(l=>!/^(LOCATION):$/.test(l)).map(l=>{let r='',n=0;for(const c of l){const b=enc.encode(c).length;if(n+b>73){r+='\r\n ';n=1}r+=c;n+=b}return r}).join('\r\n')+'\r\n'}
+// ---------- drawing ----------
+const pol=(a,r)=>{a=(a-90)*Math.PI/180;return [+(r*Math.cos(a)).toFixed(2),+(r*Math.sin(a)).toFixed(2)]};
+const arc=(a,b,r,rev)=>{const [x,y]=pol(rev?b:a,r),[u,v]=pol(rev?a:b,r);return `M${x} ${y}A${r} ${r} 0 ${b-a>180?1:0} ${rev?0:1} ${u} ${v}`};
+const wedge=(a,b,r0,r1)=>{const p=pol(a,r0),q=pol(a,r1),s=pol(b,r1),t=pol(b,r0);return `M${p}L${q}A${r1} ${r1} 0 0 1 ${s}L${t}A${r0} ${r0} 0 0 0 ${p}Z`};
+const DAY=864e5,D0=Date.UTC(Y,0,1),doy=t=>Math.round((t-D0)/DAY),MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const lastSun=m=>{const d=new Date(Date.UTC(Y,m+1,0));return d.getTime()-d.getUTCDay()*DAY};
+const todayT=()=>{const d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())};
+let uid=0;
+function scene(R,lv){const c='c'+(++uid),hz=34,sy=hz+30-lv*100;let o=`<clipPath id="${c}"><circle r="${R}"/></clipPath><g clip-path="url(#${c})"><circle r="${R}" fill="var(--paper)"/>`;
+ for(let y=-R+4,g=3.2;y<hz;y+=g,g+=.17){const d=Math.abs(y-sy),h=d<84?Math.sqrt(84*84-d*d):0;const w=Math.sqrt(Math.max(0,R*R-y*y));const j=(y*7%11)-5;
+  o+=h?`<path d="M${-w} ${y.toFixed(1)}H${(-h-j*2).toFixed(1)}M${(h+j*3).toFixed(1)} ${y.toFixed(1)}H${w.toFixed(1)}"/>`:`<path d="M${-w} ${y.toFixed(1)}H${w}"/>`}
+ for(let i=0;i<56;i++){const a=i*360/56,l=i%2?60:76,p=pol(a,48),q=pol(a,l);o+=`<path stroke-width="1.3" d="M${p[0]} ${(p[1]+sy).toFixed(1)}L${q[0]} ${(q[1]+sy).toFixed(1)}"/>`}
+ o+=`<circle cy="${sy}" r="40" fill="var(--ochre)" stroke-width="1.6"/>`;
+ const hill=(d,fn,n)=>{const k='h'+(++uid);let s=`<clipPath id="${k}"><path d="${d}"/></clipPath><path d="${d}" fill="var(--paper)" stroke-width="1.5"/><g clip-path="url(#${k})">`;for(let i=0;i<n;i++)s+=`<path d="${fn(i)}"/>`;return s+'</g>'};
+ o+=hill(`M-${R} 30C-150 -4 -96 8 -40 30S70 50 120 18S200 2 ${R} 16V${R}H-${R}Z`,i=>`M${-R+i*6} -20l-26 90`,Math.ceil(R/2.6));
+ o+=hill(`M-${R} 74C-170 50 -110 40 -30 58S90 84 150 58S210 40 ${R} 44V${R}H-${R}Z`,i=>`M${-R-20+i*9} 30q16 24 6 70`,Math.ceil(R/4));
+ const k='n'+(++uid),f=`M-${R} 104C-140 80 -60 76 10 88S150 112 ${R} 84V${R}H-${R}Z`;
+ o+=`<clipPath id="${k}"><path d="${f}"/></clipPath><path d="${f}" fill="var(--near)"/><g clip-path="url(#${k})" stroke="var(--furrow)">`;
+ for(let x=-900;x<=900;x+=46)o+=`<path stroke-width="${Math.abs(x)<300?1.5:1.1}" d="M${(x*.06).toFixed(1)} 76Q${(x*.3).toFixed(1)} 120 ${x} ${R+20}"/>`;
+ o+='</g>';
+ // tree and house
+ o+=`<g fill="var(--near)" stroke="var(--near)"><path d="M116 92c3-20 2-34 1-46l6 0c-1 14 0 28 4 46z"/><path d="M120 54c-24 4-32-14-20-24c-6-16 14-26 24-16c12-8 28 4 22 18c10 12-6 26-26 22z"/><path d="M-118 76v-15l13-10l13 10v15z"/></g><path stroke="var(--furrow)" d="M104 36q8 8 18 4M112 24q10 6 20 0M122 48q10 2 16-6M-108 76v-9h6v9"/>`;
+ o+=`<path fill="none" stroke-width="1.5" d="M-86 ${-60}q7-7 11 0q5-7 12-1M-62 ${-82}q6-6 9 0q4-6 10-1M-112 ${-88}q5-5 8 0q4-5 8-1"/></g><circle r="${R}" fill="none" stroke-width="1.6"/>`;
+ return `<g stroke="var(--ink)" stroke-width=".9" fill="none">${o}</g>`}
+const STN={y:['Start','Extend','Protect','Decide'],n:['Test','Choose','Build','Decide']};
+function stage(s,g,q){const dl=delayed(s,g),k=s['g'+g+'_know']==='n'?'n':'y';if(!dl)return STN[k][q];return q?STN[k][[0,0,1,3][q]]:'Wait'}
+function wheel(s,o={}){const gs=o.goals?goals(s):[];let h='',R=292;
+ for(let i=0;i<365;i++){const t=new Date(D0+i*DAY),a=i*360/365,sun=t.getUTCDay()===0,m1=t.getUTCDate()===1,p=pol(a,m1?248:sun?270:280),q=pol(a,R);h+=`M${p}L${q}`}
+ let v=`<path d="${h}" stroke="var(--ink)" stroke-width="1"/><circle r="${R}" fill="none" stroke="var(--ink)" stroke-width="1.8"/><circle r="268" fill="none" stroke="var(--ink)" stroke-width=".7"/><circle r="246" fill="none" stroke="var(--ink)" stroke-width="1.2"/>`;
+ MON.forEach((m,i)=>{const a=doy(Date.UTC(Y,i,15))*360/365,low=a>90&&a<270;const [x,y]=pol(a,257);v+=`<text transform="translate(${x} ${y}) rotate(${low?a+180:a})" text-anchor="middle" dy="5.4" font-size="17.5">${m}</text>`});
+ for(let m=0;m<12;m++){const a=doy(lastSun(m))*360/365;v+=`<path transform="rotate(${a}) translate(0 -292)" d="M0 -8L6 0L0 8L-6 0Z" fill="var(--ochre)" stroke="var(--ink)"/>`}
+ const td=doy(todayT());if(td>=0&&td<365&&!o.file)v+=`<path transform="rotate(${td*360/365})" d="M0 -300L-7 -313H7Z" fill="var(--ink)"/>`;
+ gs.forEach((g,i)=>{const r1=241-i*23,r0=r1-20;for(let q=0;q<4;q++){const a=q*90+.8,b=q*90+89.2,n=stage(s,g,q),lv={Wait:0,Start:1,Test:1,Extend:2,Choose:2,Protect:2,Build:2,Decide:3}[n],low=q===1||q===2,id='t'+(++uid),mid=(r0+r1)/2;
+   v+=`<path d="${wedge(a,b,r0,r1)}" fill="${lv===2?'var(--ochre)':lv===3?'var(--near)':'var(--paper)'}" stroke="var(--ink)" stroke-width="1" ${lv===0?'stroke-dasharray="3 3"':''}/><path id="${id}" d="${arc(a,b,low?mid+5:mid-5,low)}" fill="none"/><text font-size="15" style="fill:${lv===3?'#f5efe2':lv===2?'#1a1410':'var(--ink)'}"><textPath href="#${id}" startOffset="50%" text-anchor="middle">${n}${q?'':' · '+esc(short(s,g))}</textPath></text>`}});
+ const rs=gs.length?241-gs.length*23-4:240;
+ v+=`<g transform="scale(${(rs/240).toFixed(3)})">${scene(240,o.sun??.5)}</g>`;
+ return `<svg viewBox="-316 -318 632 634" role="img" aria-label="${esc(o.alt||'The year 2027 as a wheel of 365 days. Diamonds mark the twelve monthly check-ins.')}">${v}</svg>`}
+function areas(s){let v='';const R=212;
+ for(const r of [.25,.5,.75,1])v+=`<circle r="${R*r}" fill="none" stroke="var(--rule)"/>`;
+ v+=`<defs><pattern id="hz" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="var(--ink)" stroke-width="1.5"/></pattern></defs>`;
+ AREAS.forEach(([id,,n],i)=>{const a=i*45+1.2,b=i*45+43.8,im=s['imp_'+id],li=s['liv_'+id];
+  if(im)v+=`<path d="${wedge(a,b,0.1,im/10*R)}" fill="url(#hz)" stroke="var(--ink)" stroke-width="1.4"/>`;
+  if(li)v+=`<path d="${wedge(a,b,0.1,li/10*R)}" fill="var(--ochre)" stroke="var(--ink)" stroke-width="1"/>`;
+  if((s.focus||[]).includes(id))v+=`<path d="${arc(a,b,R+5,0)}" fill="none" stroke="var(--ink)" stroke-width="5"/>`;
+  const [x,y]=pol(i*45+22.5,R+18);v+=`<text x="${x}" y="${y+6}" font-size="22" text-anchor="${x>0?'start':'end'}">${n}</text>`});
+ return `<svg viewBox="-290 -240 580 480" role="img" aria-label="Importance and recent action in eight areas of life">${v}</svg>`}
+// ---------- state and saving ----------
+const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
+let S={},dirty=new Set(),ref=null,ready=false,exists=false,busy=false,tid,msg='',dl=null,confirmReset=false,last=Date.now();
+try{S=JSON.parse(localStorage.getItem(LS))||{}}catch{}
+const local0=S.at||0;
+const say=t=>{$('#live').textContent=t};
+function stat(t){msg=t;const e=$('#stat');if(e)e.textContent=t}
+function mark(...ks){ks.forEach(k=>dirty.add(k));S.at=Date.now();try{localStorage.setItem(LS,JSON.stringify(S))}catch{}if(ref)stat('Saving');clearTimeout(tid);tid=setTimeout(flush,Date.now()-last>8000?50:900)}
+async function flush(){if(!ready||busy||!dirty.size)return;busy=true;last=Date.now();const ks=[...dirty];dirty.clear();
+ try{const p={at:S.at||Date.now()};ks.forEach(k=>p[k]=S[k]??null);if(exists)await ref.update(p);else{await ref.set(JSON.parse(JSON.stringify(S)));exists=true}stat('Saved')}
+ catch(e){ks.forEach(k=>dirty.add(k));stat('Not saved yet');clearTimeout(tid);tid=setTimeout(flush,6000)}
+ busy=false;if(dirty.size){clearTimeout(tid);tid=setTimeout(flush,900)}}
+async function connect(){try{const u=window.claude?.use;if(!u){stat('Saved in this browser');return}
+  u('downloads').then(d=>{dl=d;refresh()}).catch(()=>{});
+  const [db,user]=await Promise.all([u('db'),u('user')]);const id=db&&user?await user.id():null;if(!id){stat('Saved in this browser');return}
+  ref=db.doc('data/users/'+id+'/workbook');let sn;for(let i=0;;i++){try{sn=await ref.get();if(sn.exists||!sn.metadata?.fromCache)break}catch(e){if(i>4)throw e}await new Promise(r=>setTimeout(r,1500*(i+1)));if(i>7)throw 0}
+  exists=sn.exists;const d=exists?sn.data():{},edits=Object.fromEntries([...dirty].map(k=>[k,S[k]]));
+  if(exists&&(d.at||0)>=local0){S={...d,...edits};if(!Object.keys(edits).length){try{localStorage.setItem(LS,JSON.stringify(S))}catch{}}}else Object.keys(S).forEach(k=>dirty.add(k));
+  ready=true;stat('Saved');if(Object.keys(edits).length){fill();refresh();bar()}else{route(true)}flush()}
+ catch(e){stat('Saved in this browser')}}
+const set=(k,v)=>{S[k]=v;mark(k)};
+// ---------- form pieces ----------
+const ta=(k,l,o={})=>`<div class="f"><label for="${k}">${l}</label>${o.h?`<p class="hint">${o.h}</p>`:''}<textarea id="${k}" data-k="${k}" rows="${o.r||3}" ${o.p?`placeholder="${esc(o.p)}"`:''} ${o.lock?`data-lock="${o.lock}"`:''}>${esc(S[k])}</textarea></div>`;
+const inp=(k,l,o={})=>`<div class="f"><label for="${k}">${l}</label>${o.h?`<p class="hint">${o.h}</p>`:''}<input type="${o.t||'text'}" id="${k}" data-k="${k}" value="${esc(S[k])}" ${o.p?`placeholder="${esc(o.p)}"`:''} ${o.a||''} ${o.lock?`data-lock="${o.lock}"`:''} autocomplete="off"></div>`;
+const btns=(k,os,c='ch')=>`<div class="${c}" role="group">${os.map(([v,t,a])=>`<button type="button" id="${k}-${v}" data-set="${k}" data-v="${v}" ${a?`aria-label="${esc(a)}"`:''} aria-pressed="false">${t}</button>`).join('')}</div>`;
+const pick=(k,l,os,o={})=>`<div class="f"><p class="q1">${l}</p>${o.h?`<p class="hint">${o.h}</p>`:''}${btns(k,os,o.c)}${o.e?`<div class="ends"><span>${o.e[0]}</span><span>${o.e[1]}</span></div>`:''}</div>`;
+const num=(a,b)=>Array.from({length:b-a+1},(_,i)=>[a+i,a+i]);
+function quest(x=''){return `<h3>The last two weeks</h3><p class="soft sm" style="margin:6px 0 16px">0 means at no time. 5 means all of the time.</p>${W5.map((q,i)=>`<fieldset><legend>${q}.</legend>${btns('w'+i+x,W5A.map((a,n)=>[n,n,n+': '+a]),'seg')}<div class="ends" data-r="ans" data-a="w${i}${x}"></div></fieldset>`).join('')}
+ <h3 style="margin-top:34px">Your life as a whole</h3><p class="soft sm" style="margin:6px 0 16px">1 means strongly disagree. 7 means strongly agree.</p>${SL.map((q,i)=>`<fieldset><legend>${q}.</legend>${btns('s'+i+x,SLA.slice(1).map((a,n)=>[n+1,n+1,(n+1)+': '+a]),'seg')}<div class="ends" data-r="ans" data-a="s${i}${x}"></div></fieldset>`).join('')}`}
+const cap2=()=>{const w=w5(S);return w!=null&&w<=28?2:3};
+const care=w=>w==null||w>=50?'':`<div class="note"><p>${w<=28?'Your score is low. Please talk with a doctor or a therapist about how the last two weeks have been. That comes before any goal. If you feel unsafe or are thinking about ending your life, call or text 988 in the United States, or your local emergency number.':'The World Health Organization suggests that a score below 50 is a reason to talk with a doctor or a therapist, because low scores can go with depression. It is not a diagnosis.'}</p><p>${w<=28?'You can continue here if you want to. The workbook will ask for two goals at most, and the smallest versions are enough.':'You can continue here. Choose small goals, and let the smallest version be enough.'}</p></div>`;
+// ---------- sections ----------
+const SEC=[
+{t:'Where you are now',m:3,p:1,why:'These ten questions give you a starting number. You answer them again in June and December, so that you can see whether your life changed and not only whether you were busy.',src:'The first five are the WHO-5 Well-Being Index (World Health Organization, 2024). The other five are the Satisfaction With Life Scale (Ed Diener and colleagues, 1985).',
+ ex:[['How to answer','Think of the last two weeks as they were, not of your best week. The first answer that comes to mind is good enough.']],b:()=>quest()+'<div data-r="scores"></div>',ok:()=>w5(S)!=null},
+{t:'What matters most to you',m:5,p:1,why:'The next pages ask about things that went badly. In four experiments, people who wrote about their values first were less defensive about criticism afterwards. The order mattered: values come before problems.',src:'Clayton Critcher, David Dunning and David Armor, 2010.',
+ ex:[['Ana wrote about Family',EX.essay],['Another answer, about Courage','I respect people who say the difficult thing kindly. In June I told my brother that I would not lend him money again, and we are still friends.']],
+ b:()=>`<div class="f"><p class="q1">Choose three. Tap them in order of importance.</p>${VALS.map(([g,a])=>`<p class="soft sm" style="margin:12px 0 5px">${g}</p><div class="ch">${a.map(v=>`<button type="button" id="v-${v}" data-tog="vals" data-v="${v}" data-max="3" aria-pressed="false">${v}</button>`).join('')}</div>`).join('')}</div><div data-r="ranks"></div>${ta('essay','Why does the first one matter to you, apart from what other people think? Describe one moment in 2026 when you lived it.',{r:6,h:'Three to five sentences.'})}`,ok:()=>(S.vals||[]).length&&S.essay},
+{t:'Three things that went well',m:5,p:1,why:'Write what happened, and then what you did that helped. Success in something you did yourself is the strongest source of belief that you can do it again; the psychologist Albert Bandura named this mastery experience. Small things count.',src:'Albert Bandura, 1977.',
+ ex:[['Ana',EXW(0)],['Ana, something smaller',EXW(2)]],
+ b:()=>[0,1,2].map(i=>`<div class="card"><h3>${['First','Second','Third'][i]}</h3>${inp(`win${i}a`,'What went well in 2026?')}${inp(`win${i}b`,'What did you do that helped?')}</div>`).join(''),ok:()=>S.win0a},
+{t:'One hard thing, seen from outside',m:4,p:1,why:'Write about yourself by name, as a kind person who watched your year would write. In 25 experiments this had a small advantage over going through the event again as “I”. The authors say the evidence is uncertain, but it costs nothing.',src:'Elizabeth Murdoch and colleagues, 2023.',
+ ex:[['Ana',EX.hard+' '+EX.learn],['Another answer','Marcus waited for the perfect moment to apply, and three chances passed. He learned that he decides better with a date on the calendar.']],
+ b:()=>`<div class="note">Choose something difficult, but not the most painful event of your year. That one deserves a person to talk with, not a four-minute page.</div>${inp('name','Your first name')}<div data-r="hardl"></div>${ta('hard','What kept getting in the way in 2026? Write with your name and “he”, “she” or “they”.',{r:4})}${ta('learn','What is one practical lesson worth keeping?',{r:3,h:'A lesson about how you arrange things, not about what kind of person you are.'})}`,ok:()=>S.hard},
+{t:'What to put down',m:2,p:1,why:'Some goals use energy every month and do not move. Letting go of a goal that cannot work goes with less distress, and starting a new goal you can reach goes with more wellbeing. You will choose the new ones in part two.',src:'Meaghan Barlow, Carsten Wrosch and Jennifer McGrath, 2020. These are links, not proof of cause.',
+ ex:[['Ana',`${EX.drop0}: let go. ${EX.drop1}: paused until June.`],['Another answer','Being the person who organises every family birthday: let go, and told my sister.']],
+ b:()=>[0,1].map(i=>`${inp('drop'+i,i?'Something else, if there is one':'What have you carried for a long time without progress?')}${btns(`drop${i}m`,[['go','Let it go'],['pause','Pause it until June']])}<div style="height:26px"></div>`).join(''),ok:()=>S.drop0||S.seen>5},
+{t:'Eight areas of your life',m:4,p:1,why:'Give each area two numbers: how important it is to you in 2027, and how well your recent weeks matched that. An area with a low number that is not important to you now can stay low. The gap is what counts.',src:'Method from the Valued Living Questionnaire, Kelly Wilson and colleagues, 2010.',
+ ex:[['How to read the wheel','The full length of a slice is its importance. The ochre part is what you have been living. The lines show the gap.'],['Ana','Love and family: importance 10, recent weeks 5. Habits: importance 5, recent weeks 5, so she leaves it alone.']],
+ b:()=>`<figure data-r="wheel8" class="stick"></figure>${AREAS.map(([id,n])=>`<div class="ar"><span>${n}</span>${[['imp_','Importance'],['liv_','Recent weeks']].map(([p,l])=>`<div><label for="${p+id}">${l}<output data-out="${p+id}">${S[p+id]??'–'}</output></label><input type="range" min="1" max="10" id="${p+id}" data-k="${p+id}" data-n="1" class="${S[p+id]==null?'un':''}" value="${S[p+id]??5}"></div>`).join('')}</div>`).join('')}<div data-r="focus" style="margin-top:26px"></div>`,ok:()=>(S.focus||[]).length},
+{t:'An ordinary Tuesday in December',m:3,p:2,why:'Describe one normal day at the end of a good 2027. Picturing a specific, pleasant future scene helps people choose a later benefit over a quick one. Picturing success alone can lower effort, so section 10 adds the obstacle.',src:'Sarah Rösch, Davide Stramaccia and Roland Benoit, 2022. 48 articles, g = 0.44.',
+ ex:[['Ana',EX.scene],['Another beginning','It is raining and I do not mind. I answer one message from Dana, close the laptop and…']],
+ b:()=>`<div data-r="foc2"></div>${ta('scene','It is Tuesday 14 December 2027, and the areas you chose are going well. Where do you wake up? Who is there? What do you do? How does your body feel?',{r:8,h:'Write in the present tense. Use details you could see, hear or smell.'})}`,ok:()=>S.scene},
+{t:'Choose your goals',m:7,p:2,why:'Three goals is the limit and two is a good number: detailed plans for many goals at once lowered commitment in experiments. Choose goals you want. In 11 studies, wanting a goal went with progress, and feeling you should have it did not.',src:'Amy Dalton and Stephen Spiller, 2012; Richard Koestner and colleagues, 2008.',
+ bars:['Resolutions still kept after one year',[['To start or build something',58.9],['To stop or avoid something',47.1]],'Martin Oscarsson and colleagues, 2020. 1,066 people, who chose their own kind of goal.'],
+ ex:[['Start with an idea','Tap an idea and change the words until it is yours. It also fills in a weekly action and a smallest version, which saves time later.'],['Stop, turned into start','“Stop looking at my phone at night” becomes “Charge my phone in the kitchen at night”.']],
+ b:()=>gslots().map(g=>`<div class="card" data-r="goal" data-a="${g}"></div>`).join(''),ok:()=>goals(S).length},
+{t:'Make each goal a weekly action',m:6,p:2,why:'You cannot fully control a result, but you can control an action on a given day. In 27 sport studies, goals about the action improved performance much more (1.36) than goals about the result (0.09). Most of those studies were not randomised, so trust the direction and not the exact size.',src:'Owen Williamson and colleagues, 2022.',
+ ex:[['Ana, who knows what to do','Each week I will walk or run for 30 minutes. Monday, Wednesday and Friday, 6:45 am, from the front door, right after coffee. Smallest version: ten minutes, or once around the block.'],['Ana, who is still finding out','Each week I will spend one session on the craft I am testing. Ways to test: a pottery class, drawing with Sam, a woodcarving book.']],
+ b:()=>need()||goals(S).map(g=>{const k='g'+g+'_',n=S[k+'know']==='n';return `<div class="card"><h3>${esc(S[k+'title'])}</h3>${inp(k+'act','Each week I will…',{p:'an action you can see yourself doing'})}${n?ta(k+'ways','Three ways to test, one after the other',{r:2,h:'Put a comma between them. You test each one for about four weeks.'}):''}<div class="f"><p class="q1">On these days</p><div class="seg">${DS.map((d,i)=>`<button type="button" id="${k}d${i}" data-tog="${k}days" data-v="${i}" data-num="1" aria-label="${DN[i]}" aria-pressed="false">${d}</button>`).join('')}</div></div><div class="two">${inp(k+'time','At this time',{t:'time'})}${inp(k+'min','For how many minutes?',{t:'number',a:'min="1" max="600" inputmode="numeric"'})}</div>${inp(k+'place','Where, and right after what?',{p:'at the kitchen table, right after coffee',h:'An existing habit is the best reminder.'})}${inp(k+'small','The smallest version that still counts',{p:'two to ten minutes, possible on your worst day'})}${inp(k+'mile',`By ${fd(mileT(S,g))}, this is true:`,{p:n?'I have chosen the way that suits me':'something you can count or see'})}</div>`}).join('')+'<div class="card"><h3>Your week so far</h3><div data-r="week"></div></div>',ok:()=>goals(S).length&&goals(S).every(g=>S['g'+g+'_act']&&(S['g'+g+'_days']||[]).length)},
+{t:'Plan for the obstacle',m:7,p:2,why:'First write the good result, and then the obstacle that is most likely in you or around you. Keep that order. The “if–then” sentence makes the decision now, before the hard moment. In 24 tests with 15,907 people this method had a small to medium effect, probably smaller after correction for unpublished studies.',src:'Gabriele Oettingen’s method, reviewed by Guoxia Wang, Yi Wang and Xiaosong Gai, 2021.',
+ ex:[['Ana, for exercise',`If ${low(EX.g0_obs)}, then I will ${EX.g0_then}`],['Another answer','If I open the news at lunch, then I will put the phone in my bag and walk to the corner first.'],['Why allow skips?','In a step-count study, groups with a few allowed skips reached their goals up to 40% more often than groups with strict or easy goals (Marissa Sharif and Suzanne Shu, 2017).']],
+ b:()=>need()||goals(S).map(g=>{const k='g'+g+'_';return `<div class="card"><h3>${esc(S[k+'title'])}</h3>${ta(k+'out','If you do this until the end of March, what is the best thing it gives you?',{r:2})}${inp(k+'obs','What is most likely to stop you?',{lock:k+'out',h:'Imagine that it is April and you gave up. What happened?',p:'Write the good result first'})}<div class="f"><p class="q1">Which sentence is closest?</p><div class="ch" style="flex-direction:column">${KINDS.map(([v,t])=>`<button type="button" id="${k}kind-${v}" data-set="${k}kind" data-v="${v}" aria-pressed="false">${t}</button>`).join('')}</div></div><div data-r="kind" data-a="${g}"></div><div data-r="ift" data-a="${g}"></div>${ta(k+'then','…then I will',{r:2,lock:k+'obs',h:'One small action you can do in that moment.'})}${pick(k+'skip','Allowed skips each week',[[0,'None'],[1,'One'],[2,'Two']])}</div>`}).join('')+(goals(S).length?'<div class="note">Before you continue, close your eyes for 15 seconds for each goal. See yourself doing the first two minutes of it, in that place, on that day.</div>':''),ok:()=>goals(S).length&&goals(S).every(g=>S['g'+g+'_obs']&&S['g'+g+'_then'])},
+{t:'Check that it fits',m:3,p:2,why:'People plan from a good week. In one study, students expected to need 33.9 days for a thesis and needed 55.5. Use a difficult week from last autumn as your measure, and remove something now if the plan is too big.',src:'Roger Buehler, Dale Griffin and Michael Ross, 1994.',
+ ex:[['Ana','In a difficult week in October I had about six free hours. My plan needs 3.3 hours, so it fits. Morning walks help the evenings at home, because I am more patient.'],['When two goals compete','Do both in one activity, such as walking with a friend. Or start one of them in April.']],
+ b:()=>need()||`${inp('free','In a difficult week in 2026, how many hours were really free?',{t:'number',a:'min="0" max="80" step="0.5" inputmode="decimal"',h:'After work, sleep, care for others, travel and meals.'})}<div data-r="fit"></div><div data-r="pairs"></div>`,ok:()=>S.free},
+{t:'Make it last',m:5,p:2,why:'This hour will not change your year alone. In a trial published on 28 December 2026, one-time resolution exercises made no clear difference over 12 months. Checking your progress does help, and it helps more when you write it down or report it to someone.',src:'Martin Oscarsson and colleagues, 2026; Benjamin Harkin and colleagues, 2016, 138 studies.',
+ ex:[['Ana’s person','Rosa, my first team lead. I respect her opinion, and she will ask me how it went.'],['Ana’s thank-you',`To ${EX.thx_who}. ${EX.thx_what}`]],
+ b:()=>`<div class="f"><p class="q1">The other areas do not need goals. Is there one small thing in each that you want to keep?</p><p class="hint">Write something you already do. “Leave alone” is a good answer.</p><div data-r="keeps"></div></div>${inp('partner','Who will receive one line from you each month?',{h:'Choose a person whose opinion you respect, and not a public post. Write a name.'})}<div class="card"><h3>End with a thank-you</h3>${inp('thx_who','One person who helped you in 2026')}${ta('thx_what','What did they give you, and what did it cost them?',{r:3,h:'Two sentences. You may want to send them.'})}</div>`,ok:()=>S.partner||S.thx_what}];
+function EXW(i){return [['Ran five kilometres without stopping in October.','I ran with Sam every Tuesday, so I never had to decide.'],0,['My father and I talk every week again.','I put the call in my calendar for Sunday at six.']][i].join(' What helped: ')}
+const N=SEC.length,TOT=SEC.reduce((a,s)=>a+s.m,0),PM=p=>SEC.filter(s=>s.p===p).reduce((a,s)=>a+s.m,0);
+const need=()=>goals(S).length?'':'<div class="note">Write at least one goal in section 8 first. <button class="btn" data-go="8" style="margin-top:10px">Go to section 8</button></div>';
+const gslots=()=>{const n=Math.max(goals(S).length?Math.max(...goals(S))+1:0,Math.min(cap2(),(S.focus||[]).length||1));return Array.from({length:Math.min(3,n)},(_,i)=>i)};
+// ---------- live regions ----------
+const NEG=/\b(stop|quit|avoid|less|fewer|don['’]?t|never|lose|cut|reduce|no more|without)\b/i;
+const R={
+ans:a=>{const v=S[a];return v==null?'<span>&nbsp;</span>':`<span>${a[0]==='w'?W5A[v]:SLA[v]}</span>`},
+scores:()=>{const a=w5(S),b=sl(S);return (a!=null?`<p style="font-size:21px;margin-top:8px">Wellbeing: <strong>${a}</strong> of 100</p>`+care(a):'')+(b!=null?`<p style="font-size:21px">Life satisfaction: <strong>${b}</strong> of 35</p>`:'')},
+ranks:()=>(S.vals||[]).length?`<p style="font:400 27px/1.3 var(--d);margin-bottom:24px">${S.vals.map((v,i)=>`${i+1}. ${esc(v)}`).join('&ensp; ')}</p>`:'',
+hardl:()=>S.name?`<p class="soft" style="margin-bottom:18px">Begin with: “In 2026, ${esc(S.name)}…”</p>`:'',
+wheel8:()=>areas(S),
+gap:()=>'',
+focus:()=>{const g=AREAS.filter(a=>S['imp_'+a[0]]&&S['liv_'+a[0]]).map(a=>[a[0],a[1],S['imp_'+a[0]]*(10-S['liv_'+a[0]])]).sort((x,y)=>y[2]-x[2]);if(g.length<3)return '<p class="soft">When you have marked at least three areas, the largest gaps appear here.</p>';
+ const m=cap2();return `<div class="f"><p class="q1">Your largest gaps come first. Choose up to ${m===2?'two':'three'} areas to work on this year.</p><p class="hint">You may choose differently from the numbers.</p><div class="ch">${g.map(x=>`<button type="button" id="fo-${x[0]}" data-tog="focus" data-v="${x[0]}" data-max="${m}" aria-pressed="false">${x[1]}</button>`).join('')}</div></div>`},
+foc2:()=>(S.focus||[]).length?`<p class="soft">Your areas: ${esc(list(S.focus.map(f=>AN[f])))}.</p>`:'',
+goal:g=>{g=+g;const k='g'+g+'_';if(!S[k+'area']&&(S.focus||[])[g])S[k+'area']=S.focus[g];const a=S[k+'area'],t=S[k+'title']||'',st=(START[a]||[]),pk=st.find(x=>x.t===t);const w=S[k+'want'],sh=S[k+'should'];
+ return `<h3>${['First goal','Second goal, if you want one','Third goal, if you want one'][g]}</h3>
+ <div class="f"><label for="${k}area">Area</label><select id="${k}area" data-k="${k}area"><option value="">Choose an area</option>${AREAS.map(x=>`<option value="${x[0]}" ${x[0]===a?'selected':''}>${x[1]}</option>`).join('')}</select></div>
+ ${a?`<div class="f"><p class="q1">Ideas to start from</p><div class="ch">${st.map((x,i)=>`<button type="button" id="${k}st${i}" data-start="${g}:${i}" aria-pressed="${x.t===t}">${x.t}</button>`).join('')}</div>${pk?.e?`<p class="hint" style="margin-top:9px">${pk.e}</p>`:''}</div>`:''}
+ ${inp(k+'title','In 2027 I will…',{p:'start, build, learn or keep something'})}${NEG.test(t)&&!pk?'<div class="note">This goal may say what to stop. What will you do in its place? Write that.</div>':''}
+ ${inp(k+'dir','In December, this is true:',{p:'one sentence in the present tense'})}
+ ${pick(k+'want','I want this for myself',num(1,7),{c:'seg',e:['not at all','very much']})}${pick(k+'should','I feel that I should, or other people expect it',num(1,7),{c:'seg',e:['not at all','very much']})}
+ ${w!=null&&sh!=null&&(sh>w||w<5)?`<div class="note">This looks more like a “should” than a “want”. What version of this goal would serve ${esc((S.vals||['what matters to you'])[0])}? Change the words, or choose another goal.</div>`:''}
+ ${pick(k+'know','Do you already know which weekly actions lead there?',[['y','Yes, I need to do them'],['n','Not yet, I need to find out']])}${S[k+'know']==='n'?'<p class="soft sm" style="margin-top:-12px">Good to know. Your first three months are for testing, not for results.</p>':''}`},
+week:()=>goals(S).map(g=>weekRow(S,g)).join(''),
+kind:g=>{const k=KINDS.find(x=>x[0]===S['g'+g+'_kind']);return k?`<div class="note">${k[2]}</div>`:''},
+ift:g=>S['g'+g+'_obs']?`<p style="font:400 25px/1.3 var(--d);margin-bottom:10px">If ${esc(low(nod(S['g'+g+'_obs'])))}…</p>`:'',
+fit:()=>{const h=goals(S).reduce((t,g)=>t+hours(S,g),0),f=+S.free||0;if(!f)return'';const m=Math.max(h,f),p=Math.round(h/f*100);return `<div class="hb"><div>Your plan: ${hr(h)}<i class="on" style="width:${h/m*100}%"></i></div><div>Free in a difficult week: ${hr(f)}<i style="width:${f/m*100}%"></i></div></div>${h>f*.85?`<div class="note">The plan uses ${p}% of a difficult week. Shorten a session, remove a day or start one goal in April. The limit used here is 85%. It is a working rule, not a research result.</div>`:`<p>The plan uses ${p}% of a difficult week. It fits.</p>`}`},
+pairs:()=>{const t=g=>S['g'+g+'_title'];return PAIR.filter(([a,b])=>t(a)&&t(b)).map(([a,b])=>{const k='pair'+a+b;return `<div class="card"><p class="q1" style="font-size:19px;font-weight:500">${esc(t(a))}<br><span class="soft">and</span> ${esc(t(b))}</p>${btns(k,[['h','They help each other'],['n','No effect'],['c','They compete']])}${S[k]==='c'?`<p class="q1" style="margin:18px 0 8px">What will you do about it?</p>${btns('fix'+a+b,[['both','Do both in one activity'],['a',`Start “${esc(t(a))}” in April`],['b',`Start “${esc(t(b))}” in April`],['small','Make one of them smaller']])}${/both|small/.test(S['fix'+a+b]||'')?'<p class="soft" style="margin-top:10px">Go back to section 9 and change the action or the minutes.</p>':''}`:''}</div>`}).join('')},
+keeps:()=>AREAS.filter(a=>!goals(S).some(g=>S['g'+g+'_area']===a[0])).map(a=>`<div class="keep"><label for="keep_${a[0]}">${a[1]}</label><input type="text" id="keep_${a[0]}" data-k="keep_${a[0]}" value="${esc(S['keep_'+a[0]])}" placeholder="Leave alone" autocomplete="off"></div>`).join(''),
+back:()=>S._miss?`<div class="note">That week was missed, and that is all it was. On your next planned day, do the smallest version${S['g'+S._miss[1]+'_small']?`: ${esc(low(nod(S['g'+S._miss[1]+'_small'])))}`:''}.</div>`:'',
+score:()=>{const r=[['January',''],['June','_6'],['December','_12']].map(([n,x])=>[n,w5(S,x),sl(S,x)]).filter(x=>x[1]!=null||x[2]!=null);return r.length?`<div class="hb" style="max-width:640px">${r.map(x=>`<div>${x[0]}: wellbeing ${x[1]??'–'} of 100, life satisfaction ${x[2]??'–'} of 35<i class="on" style="width:${x[1]??0}%"></i></div>`).join('')}</div>`:''},
+acts:()=>`${dl?`<button class="btn p" data-act="ics">Save calendar file</button><button class="btn" data-act="file">Save plan to print</button>`:''}<button class="btn ${dl?'':'p'}" data-act="copy">Copy plan as text</button>${S.partner?`<button class="btn" data-act="partner">Copy message to ${esc(nod(S.partner.split(',')[0]))}</button>`:''}<span class="soft" id="actmsg"></span>`};
+function logRow(s,i){const k=`m${i}_`,now=i===Math.max(0,new Date(todayT()).getUTCMonth());const q=i%3===2,re=i===5?'_6':i===11?'_12':null;const done=S[k+'pct']!=null&&S[k+'pct']!=='';
+ return `<details class="log" ${now?'open':''}><summary><span>${fd(lastSun(i),{weekday:'long',day:'numeric',month:'long'})}</span><span class="soft">${done?esc(S[k+'pct'])+'% done':q?(re?'Long check-in':'Quarter review'):''}</span></summary><div class="bd">${inp(k+'pct','How much of the plan did you do, in percent?',{t:'number',a:'min="0" max="100" inputmode="numeric"',h:'Smallest versions count in full.'})}${inp(k+'got','What got in the way?')}${inp(k+'chg','One change for next month',{h:'For example a new time, place or smallest version.'})}${q&&i<11?`<p><button class="btn" data-go="6">Mark the eight areas again</button></p>`:''}${re?quest(re):''}</div></details>`}
+// ---------- render ----------
+const PLAN=N+1,SOURCES=N+2,EXAMPLE=N+3,NAME=i=>i===0?'':i<=N?'section-'+i:['plan','sources','example'][i-PLAN];
+let page=0;
+function bar(){const t=Math.floor((S.elapsed||0)/60),cur=page>=1&&page<=N;
+ $('#bar').innerHTML=`<button class="tbtn" data-go="0">Contents</button><div class="strip" role="group" aria-label="Sections">${SEC.map((s,i)=>`<button style="flex-grow:${s.m}" data-go="${i+1}" class="${i&&s.p!==SEC[i-1].p?'gap ':''}${page===i+1?'cur':s.ok()?'done':''}" title="${i+1}. ${s.t}, ${s.m} min" aria-label="Section ${i+1}: ${s.t}, ${s.m} minutes"></button>`).join('')}</div>${S.elapsed!=null&&page<=N?`<button class="tbtn" data-act="timer" title="${S.run?'Pause the timer':'Start the timer'}"><span id="clock">${t}</span> of ${TOT} min${S.run?'':', paused'}</button>`:`<button class="tbtn" data-go="${PLAN}">My plan</button>`}<span class="stat" id="stat">${msg}</span>`}
+const P={
+cover:()=>{const on=SEC.filter(s=>s.ok()).length,nx=SEC.findIndex(s=>!s.ok());const toc=p=>SEC.map((s,i)=>s.p===p?`<button data-go="${i+1}"><span class="${s.ok()?'tick':''}">${s.t}</span><span class="soft">${s.m} min</span></button>`:'').join('');
+ return `<div class="wrap"><div class="cover"><div><h1>2027 year workbook</h1><p style="margin-top:18px">Look back at 2026, then choose up to three goals for 2027. It takes about one hour. At the end, your answers become a plan for the whole year, with dates.</p><div class="row"><button class="btn p" data-act="begin">${on?(nx<0?'Open my plan':`Continue with section ${nx+1}`):'Begin'}</button><button class="btn" data-go="${EXAMPLE}">See a finished example</button></div></div><figure>${wheel(S,{sun:.08+on/N*.92,alt:'The year 2027 as a wheel of 365 days around a picture of a sunrise. The sun rises as you finish sections.'})}</figure></div>
+ <div class="toc"><section><h3>Part one: look back</h3><p class="soft">${PM(1)} minutes</p>${toc(1)}</section><section><h3>Part two: plan the year</h3><p class="soft">${PM(2)} minutes</p>${toc(2)}</section></div>
+ <div class="about"><section><h3>Before you begin</h3><p>Put your phone in another room. Write short answers and stop when the time for a section is over. You can change everything later.</p></section><section><h3>What the research can promise</h3><p>Each step uses a method with studies behind it, and most effects are small to medium. Nobody has tested this exact combination. <a href="#sources">All sources</a></p></section><section><h3>Your answers</h3><p>They are saved while you type. If you share this page, other people get their own empty copy and cannot see what you wrote.</p>${on||S.at?(confirmReset?`<p>Delete all your answers? This cannot be undone.</p><div class="row"><button class="btn p" data-act="wipe">Delete everything</button><button class="btn" data-act="nowipe">Keep them</button></div>`:`<button class="tbtn" style="padding:0" data-act="reset">Delete my answers and start again</button>`):''}</section></div></div>`},
+sec:i=>{const s=SEC[i-1],nx=SEC[i],wide=innerWidth>900;return `<div class="wrap"><div class="leaf"><div class="hd"><p class="lab">§ ${i} · ${s.m} minutes · ${s.p===1?'Look back':'Plan the year'}</p><h2>${s.t}</h2></div><aside class="marg"><p>${s.why}</p><p class="src">${s.src}</p>${s.bars?`<div class="bars"><p style="color:var(--ink);margin-bottom:6px">${s.bars[0]}</p>${s.bars[1].map(b=>`<div>${b[0]}: ${b[1]}%<i style="width:${b[1]}%"></i></div>`).join('')}<p class="src">${s.bars[2]}</p></div>`:''}<details ${wide?'open':''}><summary>Examples</summary>${s.ex.map(e=>`<blockquote><b>${e[0]}</b>${esc(e[1])}</blockquote>`).join('')}</details></aside><div class="main">${s.b()}</div><nav class="ft"><button class="btn" data-go="${i-1}">Back</button><button class="btn p" data-go="${i+1}">${nx?`Next: ${nx.t}, ${nx.m} min`:'Make my plan'}</button></nav></div></div>`},
+plan:()=>goals(S).length?`<div class="wrap pad"><div class="row" data-r="acts" style="margin-bottom:30px"></div>${planHTML(S,'live')}<nav class="ft" style="margin-top:50px"><button class="btn" data-go="8">Change my goals</button><button class="btn" data-go="9">Change days and times</button><button class="btn" data-go="${SOURCES}">Sources</button></nav></div>`:`<div class="wrap pad"><h2>Your plan appears here</h2><p style="margin:14px 0 20px">It needs at least one goal.</p><div class="row"><button class="btn p" data-go="8">Go to section 8</button><button class="btn" data-go="${EXAMPLE}">See a finished example</button></div></div>`,
+sources:()=>`<div class="wrap pad" style="max-width:900px"><h2>Sources</h2><p style="margin:14px 0 8px">The workbook follows a research file of about 300 sources. “Checked” means that Claude read the abstract or the publisher’s page on 1 January 2027, mostly through PubMed. The others, and the studies named beside the starter ideas, are cited as the research file reports them.</p><p>Left out on purpose, because the evidence is missing or failed: the claim that an accountability partner gives 95% success, the “Harvard study” of written goals, the 21-day habit, and public announcements of personal goals.</p><ul class="ol">${SRC.map(r=>`<li><strong style="font-weight:600">${r[0]}.</strong> ${esc(r[1])} <a href="${esc(r[2])}" target="_blank" rel="noopener">Source</a>${r[3]?' <span class="soft">· Checked</span>':''}</li>`).join('')}</ul><p class="soft" style="margin-top:20px">This workbook is not medical, legal or financial advice.</p><button class="btn" data-go="0" style="margin-top:12px">Contents</button></div>`,
+example:()=>`<div class="wrap pad"><div class="note row" style="justify-content:space-between;margin-bottom:30px"><span>This is an example. Ana is not a real person.</span><button class="btn p" data-act="begin">${SEC.some(s=>s.ok())?'Continue mine':'Begin mine'}</button></div>${planHTML(EX,'example')}</div>`};
+function render(){const h=page===0?P.cover():page<=N?P.sec(page):page===PLAN?P.plan():page===SOURCES?P.sources():P.example();$('#app').innerHTML=h;bar();refresh(1);}
+let down=false,pend=false;addEventListener('pointerdown',()=>down=true,true);for(const n of ['pointerup','pointercancel'])addEventListener(n,()=>setTimeout(()=>{down=false;if(pend){pend=false;refresh()}},40),true);
+function refresh(now){if(down&&!now){pend=true;return}const f=document.activeElement?.id;for(const e of $$('[data-r]')){const g=e.dataset.a,typing=e.contains(document.activeElement)&&/^(text|textarea|number|time)$/.test(document.activeElement.type||'');if(typing)continue;const h=R[e.dataset.r](g);if(e._h!==h){e.innerHTML=h;e._h=h}}
+ for(const b of $$('[data-set]'))b.setAttribute('aria-pressed',String(S[b.dataset.set]??'')===b.dataset.v);
+ for(const b of $$('[data-tog]'))b.setAttribute('aria-pressed',(S[b.dataset.tog]||[]).map(String).includes(b.dataset.v));
+ for(const e of $$('[data-lock]'))e.disabled=(S[e.dataset.lock]||'').trim().length<(e.dataset.lock.endsWith('out')?12:4)&&!S[e.dataset.k];
+ if(f&&document.activeElement?.id!==f)document.getElementById(f)?.focus({preventScroll:true})}
+function fill(){for(const e of $$('[data-k]'))if(e!==document.activeElement&&S[e.dataset.k]!=null)e.value=S[e.dataset.k]}
+function go(i,keep){page=i;if(i>0&&i<=N){if(!(S.seen>=i))set('seen',i);S.page=i;mark('page')}if(i===PLAN&&goals(S).length){if(!S.start)set('start',iso(nextMon()));if(S.run)set('run',false)}delete S._miss;confirmReset=false;
+ const h='#'+NAME(i);if(location.hash!==h&&!(i===0&&!location.hash))try{history.pushState(null,'',i?h:location.pathname+location.search)}catch{location.hash=h}
+ render();if(!keep){scrollTo(0,0);const t=$('#app h1,#app h2');if(t){t.tabIndex=-1;t.style.outline='none';t.focus({preventScroll:true})}}}
+function route(keep){const h=location.hash.slice(1);let i=0;for(let j=0;j<=EXAMPLE;j++)if(NAME(j)===h)i=j;page=i;render();if(!keep)scrollTo(0,0)}
+addEventListener('hashchange',()=>route());addEventListener('popstate',()=>route());
+// ---------- events ----------
+document.addEventListener('input',e=>{const t=e.target,k=t.dataset?.k;if(!k)return;const v=t.dataset.n?+t.value:t.value;set(k,v);if(t.dataset.n){t.classList.remove('un');$(`[data-out="${k}"]`).textContent=v}if(t.tagName==='SELECT')t.blur();refresh()});
+document.addEventListener('change',e=>{if(e.target.dataset?.k){if(document.activeElement===e.target&&e.target.type!=='range'){const a=e.target;setTimeout(()=>{if(document.activeElement!==a)refresh()},0)}bar()}});
+document.addEventListener('focusout',()=>setTimeout(()=>{if(!$('#app').contains(document.activeElement))refresh()},0));
+document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b)return;const d=b.dataset;
+ if(d.go!=null)return go(+d.go);
+ if(d.set){let v=d.v;if(/^\d+$/.test(v))v=+v;set(d.set,S[d.set]===v?null:v);refresh(1);return bar()}
+ if(d.tog){const v=d.num?+d.v:d.v;let a=[...(S[d.tog]||[])];if(a.includes(v))a=a.filter(x=>x!==v);else{if(d.max&&a.length>=+d.max)a=a.slice(0,-1);a.push(v)}set(d.tog,a);
+  if(d.tog==='focus')for(let g=0;g<3;g++)if(!S[`g${g}_title`])set(`g${g}_area`,a[g]||null);refresh(1);return bar()}
+ if(d.start){const [g,i]=d.start.split(':').map(Number),k=`g${g}_`,x=START[S[k+'area']][i];Object.assign(S,{[k+'title']:x.t,[k+'dir']:x.d,[k+'act']:x.a,[k+'min']:x.m,[k+'small']:x.s,[k+'know']:x.k,[k+'ways']:x.w||null});mark(...['title','dir','act','min','small','know','ways'].map(n=>k+n));refresh(1);return bar()}
+ if(d.wk){const k=d.wk,o=['','f','s','x'],n=o[(o.indexOf(S[k]||'')+1)%4];set(k,n);b.className='t'+n;const l=b.title+': '+(WN[n]||'empty');b.setAttribute('aria-label',l);say(l);if(n==='x')S._miss=k;else delete S._miss;return refresh(1)}
+ act(d.act)});
+const note=t=>{const m=$('#actmsg');if(m)m.textContent=t;say(t)};
+async function save(filename,data,ok){try{await dl.save({filename,data});note(ok)}catch(e){note(e?.code==='declined'?'Not saved.':'Saving files does not work here. Copy the plan as text.')}}
+async function copy(t,ok){try{await navigator.clipboard.writeText(t);note(ok)}catch{note('Copying does not work here.')}}
+function act(a){if(a==='begin'){const nx=SEC.findIndex(s=>!s.ok());if(S.elapsed==null)S.elapsed=0;S.run=nx>=0;mark('elapsed','run');return go(nx<0?PLAN:nx+1)}
+ if(a==='timer'){set('run',!S.run);return bar()}
+ if(a==='reset'||a==='nowipe'){confirmReset=a==='reset';return render()}
+ if(a==='wipe'){S={at:Date.now()};dirty.clear();confirmReset=false;try{localStorage.setItem(LS,JSON.stringify(S))}catch{}if(ready)ref.set({at:S.at}).then(()=>{exists=true;stat('Saved')}).catch(()=>stat('Not deleted yet. Try again.'));return go(0)}
+ if(a==='ics')return save('2027 plan.ics',icsFile(S),'Open the file to add the plan to your calendar.');
+ if(a==='file')return save('2027 plan.html',fileHTML(S),'Open the file in a browser and print it.');
+ if(a==='copy')return copy(planText(S),'Copied.');if(a==='partner')return copy(partnerText(S),'Copied. Paste it into a message.')}
+function fileHTML(s){const css=$('#wbs').textContent.split('/*core*/');const core=css[1].split('/*end*/')[0];const vars=css[0].replace(/light-dark\(((?:[^(),]|\([^)]*\))+),((?:[^()]|\([^)]*\))+)\)/g,'$1').replace('color-scheme:light dark','color-scheme:light');
+ return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2027 plan</title><link rel="stylesheet" href="${$('link[href*="fonts.googleapis"]').href.replace(/&/g,'&amp;')}"><style>${vars}${core}body{padding:28px;max-width:1080px;margin:0 auto}@page{size:letter;margin:14mm}@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{padding:0 1px;font-size:12.5px;max-width:none;background:none}h1{font-size:40px}h2{font-size:27px}h3{font-size:19px}.scene{font-size:14.5px}.vals{font-size:19px}p[style*="21px"]{font-size:14.5px!important}.soft.sm,.weeks div,table{font-size:12px}.plan section{margin-top:26px;padding-top:10px}.goal,.q{padding:12px 0;break-inside:avoid}.goal{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}.q{grid-template-columns:minmax(0,10em) minmax(0,1fr)}.phead{grid-template-columns:1fr 1fr;gap:20px}.qg{grid-template-columns:repeat(3,minmax(0,1fr));font-size:12px;gap:4px 16px}.q .st{font-size:16px}dl{grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:4px 14px}dt{font-size:inherit}dd{margin:0}.goal,.q{gap:10px 22px}.phead figure{order:0}.weeks{flex-direction:row;break-inside:avoid}.tq{grid-template-columns:repeat(4,1fr)}.tr,.days,tr{break-inside:avoid}.wk i{height:17px}.days span{min-height:34px;font-size:12px}.days small{font-size:11px}h2,h3{break-after:avoid}td{height:30px}.lab,.weeks b{font-size:9.5px}}</style></head><body>${planHTML(s,'file')}</body></html>`}
+// ---------- timer ----------
+let sec=0;setInterval(()=>{if(!S.run||document.hidden||page<1||page>N)return;S.elapsed=(S.elapsed||0)+1;const c=$('#clock');if(c)c.textContent=Math.floor(S.elapsed/60);if(++sec%20===0)mark('elapsed')},1000);
+route(true);connect();
+}</script>
+
+</body></html>
