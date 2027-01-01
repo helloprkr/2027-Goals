@@ -1,12 +1,13 @@
-# 2027-Goals
-Proven Method for Goals in 2027
 # 2027 year workbook
+
+![Cover of the 2027 year workbook: the title, a Begin button, and a wheel of the year around a woodcut-style sunrise over ploughed fields](docs/cover.png)
 
 A one-page workbook that helps you look back at 2026 and plan 2027 in about one hour.
 
 You answer twelve short sections: reflection first, then goals. Your answers become a dated plan for the year, with up to three goals, a weekly rhythm, a year tracker and monthly check-ins.
 
-The page is one HTML file. It needs no account, no installation and no build step.
+The page is one HTML file. It needs no account, installation, or build step.
+You can also give this to any agent and ask them to get it up and running.
 
 ## Start
 
